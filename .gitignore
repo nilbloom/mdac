@@ -1,0 +1,10 @@
+# Private/personal versions — never commit
+private/
+config.local.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/*

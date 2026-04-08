@@ -1,0 +1,55 @@
+{
+  "_comment": "MDAC Autofill demo config. Replace ALL values with your own real info before use. See README.md for the meaning of each field and the list of valid codes.",
+
+  "shared": {
+    "arrDt": "01/01/2030",
+    "depDt": "05/01/2030",
+    "trvlMode": "1",
+    "embark": "USA",
+    "vesselNm": "XX1234",
+    "email": "your-email@example.com",
+    "region": "1",
+    "mobile": "5551234567",
+    "accommodation": {
+      "stay": "01",
+      "address1": "123 EXAMPLE STREET",
+      "address2": "",
+      "state": "14",
+      "postcode": "50000",
+      "city": "KUALA LUMPUR"
+    }
+  },
+
+  "travelers": [
+    {
+      "label": "Demo Adult 1",
+      "name": "JOHN DOE",
+      "passNo": "X00000001",
+      "nationality": "USA",
+      "pob": "USA",
+      "sex": "1",
+      "dob": "01/01/1990",
+      "passExpDte": "01/01/2032"
+    },
+    {
+      "label": "Demo Adult 2",
+      "name": "JANE DOE",
+      "passNo": "X00000002",
+      "nationality": "USA",
+      "pob": "USA",
+      "sex": "2",
+      "dob": "02/02/1992",
+      "passExpDte": "02/02/2033"
+    },
+    {
+      "label": "Demo Child",
+      "name": "SAM DOE",
+      "passNo": "X00000003",
+      "nationality": "USA",
+      "pob": "USA",
+      "sex": "1",
+      "dob": "03/03/2018",
+      "passExpDte": "03/03/2028"
+    }
+  ]
+}
